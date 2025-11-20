@@ -1,0 +1,5 @@
+com\controller\ProductController.class
+com\service\ProductService.class
+com\repository\ProductRepository.class
+com\bean\Product.class
+com\main\ProductRestApiUsingSpringDataApplication.class
